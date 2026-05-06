@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaluvadi Vydesh | CSE Developer</title>
+<meta name="description" content="Portfolio of Chaluvadi Vydesh - B.Tech CSE student, Java & Python developer.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="loader-text">CV<span>.</span></div></div>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">Vydesh<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#skills" onclick="toggleMenu()">Skills</a>
+    <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="#achievements" onclick="toggleMenu()">Achievements</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="hero-greeting">Hello, I'm</p>
+    <h1 class="hero-name">Chaluvadi <span>Vydesh</span></h1>
+    <div class="hero-role"><span id="typedText"></span><span class="cursor">|</span></div>
+    <p class="hero-bio">B.Tech CSE student at Mohan Babu University with CGPA 9.36. Passionate about building scalable software and solving real-world problems.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="resume.pdf" class="btn-outline" download>Download CV</a>
+    </div>
+    <div class="hero-socials">
+      <a href="mailto:chaluvadivydesh@gmail.com" title="Email">✉</a>
+      <a href="https://linkedin.com/in/chaluvadi-vydesh-950a2a271" target="_blank" title="LinkedIn">in</a>
+      <a href="https://github.com" target="_blank" title="GitHub">&#9670;</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="avatar-ring">
+      <div class="avatar">CV</div>
+    </div>
+    <div class="floating-badge b1">Java</div>
+    <div class="floating-badge b2">Python</div>
+    <div class="floating-badge b3">CGPA 9.36</div>
+    <div class="floating-badge b4">DSA</div>
+  </div>
+</section>
+
+
+<section id="about" class="section about-section">
+  <div class="container">
+    <h2 class="section-heading">About <span>Me</span></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a motivated Computer Science undergraduate with a strong foundation in Java, Python, Data Structures &amp; Algorithms, and Object-Oriented Programming. I'm interested in software development and building scalable applications.</p>
+        <p>Seeking an internship to apply analytical thinking and problem-solving skills while contributing to real-world software solutions.</p>
+        <div class="about-details">
+          <div class="detail-item"><span class="detail-label">University</span><span>Mohan Babu University</span></div>
+          <div class="detail-item"><span class="detail-label">Degree</span><span>B.Tech CSE (2023–27)</span></div>
+          <div class="detail-item"><span class="detail-label">CGPA</span><span>9.36</span></div>
+          <div class="detail-item"><span class="detail-label">Location</span><span>Nellore, Andhra Pradesh</span></div>
+          <div class="detail-item"><span class="detail-label">Email</span><span>chaluvadivydesh@gmail.com</span></div>
+          <div class="detail-item"><span class="detail-label">Languages</span><span>Telugu, English, Hindi</span></div>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="info-card"><div class="info-num">9.36</div><div class="info-label">CGPA</div></div>
+        <div class="info-card"><div class="info-num">2+</div><div class="info-label">Projects</div></div>
+        <div class="info-card"><div class="info-num">3+</div><div class="info-label">Certifications</div></div>
+        <div class="info-card"><div class="info-num">98.1%</div><div class="info-label">Intermediate</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <h2 class="section-heading">Skills &amp; <span>Technologies</span></h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Programming Languages</h3>
+        <div class="skill-item"><span>Java</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></div>
+        <div class="skill-item"><span>Python</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></div>
+      </div>
+      <div class="skill-group">
+        <h3>Core Concepts</h3>
+        <div class="skill-item"><span>OOP</span><div class="bar"><div class="bar-fill" data-w="88"></div></div></div>
+        <div class="skill-item"><span>Data Structures &amp; Algorithms</span><div class="bar"><div class="bar-fill" data-w="75"></div></div></div>
+        <div class="skill-item"><span>Operating Systems</span><div class="bar"><div class="bar-fill" data-w="70"></div></div></div>
+      </div>
+      <div class="skill-group">
+        <h3>Web Development</h3>
+        <div class="skill-item"><span>HTML &amp; CSS</span><div class="bar"><div class="bar-fill" data-w="82"></div></div></div>
+        <div class="skill-item"><span>JavaScript</span><div class="bar"><div class="bar-fill" data-w="75"></div></div></div>
+        <div class="skill-item"><span>PHP / Spring Boot</span><div class="bar"><div class="bar-fill" data-w="65"></div></div></div>
+      </div>
+      <div class="skill-group">
+        <h3>Tools &amp; Platforms</h3>
+        <div class="tech-tags">
+          <span class="tag">VS Code</span>
+          <span class="tag">LeetCode</span>
+          <span class="tag">Git</span>
+          <span class="tag">ServiceNow</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">MySQL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="projects" class="section projects-section">
+  <div class="container">
+    <h2 class="section-heading">My <span>Projects</span></h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-top p1">
+          <div class="project-icon">⚙️</div>
+          <div class="project-links">
+            <a href="#" title="GitHub">&#9670; Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Code Compilation &amp; Debugging Web App</h3>
+          <p>A web application that accepts user code, compiles it, and provides corrected output with debugging support.</p>
+          <ul>
+            <li>Accepts multi-language code input from users</li>
+            <li>Compiles and returns corrected output</li>
+            <li>Participated in requirement analysis, design &amp; testing</li>
+            <li>Enhanced debugging, problem-solving, and teamwork</li>
+          </ul>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-top p2">
+          <div class="project-icon">🗑️</div>
+          <div class="project-links">
+            <a href="#" title="GitHub">&#9670; Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>CleanTrack – On Time Ur Bin</h3>
+          <p>A smart waste management web app to monitor wet and dry waste collection in real time.</p>
+          <ul>
+            <li>Dashboards to track waste collection status &amp; categorize data</li>
+            <li>Backend APIs for data storage, retrieval &amp; live updates</li>
+            <li>Responsive UI for clear visualization of waste data</li>
+          </ul>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Spring Boot</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="achievements" class="section achievements-section">
+  <div class="container">
+    <h2 class="section-heading">Achievements &amp; <span>Certifications</span></h2>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="ach-icon">🏅</div>
+        <h3>Certified System Administrator</h3>
+        <p>ServiceNow</p>
+        <span class="ach-badge">Certification</span>
+      </div>
+      <div class="achievement-card">
+        <div class="ach-icon">🎖️</div>
+        <h3>Micro-Certification: Welcome to ServiceNow</h3>
+        <p>ServiceNow</p>
+        <span class="ach-badge">Certification</span>
+      </div>
+      <div class="achievement-card">
+        <div class="ach-icon">📊</div>
+        <h3>Data Science &amp; Analytics</h3>
+        <p>Future Interns</p>
+        <span class="ach-badge">Internship</span>
+      </div>
+      <div class="achievement-card">
+        <div class="ach-icon">🎓</div>
+        <h3>Academic Excellence</h3>
+        <p>CGPA 9.36 – Mohan Babu University</p>
+        <span class="ach-badge">Academic</span>
+      </div>
+      <div class="achievement-card">
+        <div class="ach-icon">📝</div>
+        <h3>Intermediate – 98.1%</h3>
+        <p>Narayana Jr College (2021–23)</p>
+        <span class="ach-badge">Academic</span>
+      </div>
+      <div class="achievement-card">
+        <div class="ach-icon">💻</div>
+        <h3>LeetCode – Actively Practicing</h3>
+        <p>DSA Problem Solving</p>
+        <span class="ach-badge">Practice</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <h2 class="section-heading">Get In <span>Touch</span></h2>
+    <p class="contact-sub">I'm open to internship opportunities, collaborations, and interesting projects. Feel free to reach out!</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="c-icon">✉</div>
+          <div><strong>Email</strong><p>chaluvadivydesh@gmail.com</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">📍</div>
+          <div><strong>Location</strong><p>Nellore, Andhra Pradesh</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">in</div>
+          <div><strong>LinkedIn</strong><p><a href="https://linkedin.com/in/chaluvadi-vydesh-950a2a271" target="_blank">chaluvadi-vydesh</a></p></div>
+        </div>
+        <div class="hobbies">
+          <h3>Hobbies</h3>
+          <div class="hobby-tags">
+            <span>✈️ Travelling</span>
+            <span>🍳 Cooking</span>
+            <span>🔍 Exploring New Things</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject">
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message ✉</button>
+        <div id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <p>Designed &amp; Built by <strong>Chaluvadi Vydesh</strong></p>
+    <p class="footer-sub">B.Tech CSE | Mohan Babu University | Nellore, AP</p>
+    <div class="footer-links">
+      <a href="mailto:chaluvadivydesh@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/chaluvadi-vydesh-950a2a271" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
